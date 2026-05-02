@@ -1,0 +1,23 @@
+[
+  { "id": 1, "categorie": "Alimentation", "sousCategorie": "Fruits et légumes", "public": "Adultes", "titre": "Consommer des fruits et légumes", "recommandation": "Manger au moins 5 portions de fruits et légumes par jour.", "source": "PNNS" },
+  { "id": 2, "categorie": "Alimentation", "sousCategorie": "Fruits et légumes", "public": "Enfants", "titre": "Découvrir les fruits et légumes", "recommandation": "Proposer des fruits et légumes à chaque repas.", "source": "PNNS" },
+  { "id": 3, "categorie": "Alimentation", "sousCategorie": "Féculents", "public": "Adultes", "titre": "Inclure des féculents", "recommandation": "Consommer des féculents à chaque repas, de préférence complets.", "source": "PNNS" },
+  { "id": 4, "categorie": "Alimentation", "sousCategorie": "Féculents", "public": "Enfants", "titre": "Énergie pour la croissance", "recommandation": "Inclure des féculents pour soutenir la croissance.", "source": "PNNS" },
+  { "id": 5, "categorie": "Alimentation", "sousCategorie": "Produits laitiers", "public": "Adultes", "titre": "Produits laitiers", "recommandation": "Consommer 2 produits laitiers par jour.", "source": "PNNS" },
+  { "id": 6, "categorie": "Alimentation", "sousCategorie": "Produits laitiers", "public": "Enfants", "titre": "Croissance osseuse", "recommandation": "Consommer 3 produits laitiers par jour.", "source": "PNNS" },
+  { "id": 7, "categorie": "Alimentation", "sousCategorie": "Protéines", "public": "Adultes", "titre": "Limiter la viande", "recommandation": "Limiter la viande rouge à 500 g par semaine.", "source": "PNNS" },
+  { "id": 8, "categorie": "Alimentation", "sousCategorie": "Protéines", "public": "Adultes", "titre": "Augmenter les légumineuses", "recommandation": "Consommer des légumineuses au moins 2 fois par semaine.", "source": "PNNS" },
+  { "id": 9, "categorie": "Alimentation", "sousCategorie": "Sucres", "public": "Adultes", "titre": "Limiter les sucres", "recommandation": "Réduire la consommation de boissons sucrées.", "source": "PNNS" },
+  { "id": 10, "categorie": "Alimentation", "sousCategorie": "Sel", "public": "Adultes", "titre": "Limiter le sel", "recommandation": "Réduire la consommation de sel et privilégier les épices.", "source": "PNNS" },
+  { "id": 11, "categorie": "Activité physique", "sousCategorie": "Activité modérée", "public": "Adultes", "titre": "Bouger au quotidien", "recommandation": "Pratiquer 30 minutes d’activité physique modérée par jour.", "source": "PNNS" },
+  { "id": 12, "categorie": "Activité physique", "sousCategorie": "Activité modérée", "public": "Enfants", "titre": "Bouger plus", "recommandation": "Pratiquer 60 minutes d’activité physique par jour.", "source": "PNNS" },
+  { "id": 13, "categorie": "Activité physique", "sousCategorie": "Sédentarité", "public": "Adultes", "titre": "Réduire la sédentarité", "recommandation": "Limiter le temps assis et faire des pauses actives.", "source": "PNNS" },
+  { "id": 14, "categorie": "Activité physique", "sousCategorie": "Sédentarité", "public": "Enfants", "titre": "Limiter les écrans", "recommandation": "Limiter le temps d’écran à 2h par jour.", "source": "PNNS" },
+  { "id": 15, "categorie": "Activité physique", "sousCategorie": "Renforcement musculaire", "public": "Adultes", "titre": "Renforcement musculaire", "recommandation": "Faire du renforcement musculaire 2 fois par semaine.", "source": "PNNS" },
+  { "id": 16, "categorie": "Activité physique", "sousCategorie": "Renforcement musculaire", "public": "Personnes âgées", "titre": "Maintenir la force", "recommandation": "Pratiquer des exercices doux de renforcement.", "source": "PNNS" },
+  { "id": 17, "categorie": "Alimentation", "sousCategorie": "Hydratation", "public": "Adultes", "titre": "Boire de l’eau", "recommandation": "Boire de l’eau régulièrement, éviter les boissons sucrées.", "source": "PNNS" },
+  { "id": 18, "categorie": "Alimentation", "sousCategorie": "Hydratation", "public": "Personnes âgées", "titre": "Hydratation régulière", "recommandation": "Boire même sans sensation de soif.", "source": "PNNS" },
+  { "id": 19, "categorie": "Alimentation", "sousCategorie": "Matières grasses", "public": "Adultes", "titre": "Choisir de bonnes graisses", "recommandation": "Privilégier les huiles riches en oméga‑3.", "source": "PNNS" },
+  { "id": 20, "categorie": "Activité physique", "sousCategorie": "Endurance", "public": "Adultes", "titre": "Activité d’endurance", "recommandation": "Pratiquer 2h30 d’activité d’endurance par semaine.", "source": "PNNS" }
+]
+
